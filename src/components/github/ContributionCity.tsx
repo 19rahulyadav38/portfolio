@@ -86,7 +86,7 @@ function Sway({ paused, children }: { paused: boolean; children: React.ReactNode
   useFrame((_, delta) => {
     if (!group.current || paused) return;
     time.current += delta;
-    group.current.rotation.y = Math.sin(time.current * 0.35) * 0.22;
+    group.current.rotation.y = Math.sin(time.current * 0.35) * 0.15;
   });
   return <group ref={group}>{children}</group>;
 }
@@ -146,10 +146,11 @@ export default function ContributionCity({ year, active }: { year: ContributionY
         target={[0, 1.5, 0]}
         enablePan={false}
         enableZoom={false}
-        minAzimuthAngle={-0.6}
-        maxAzimuthAngle={0.6}
-        minPolarAngle={0.35}
-        maxPolarAngle={1.3}
+        // Narrow limits so the year's long axis never swings out of frame
+        minAzimuthAngle={-0.4}
+        maxAzimuthAngle={0.4}
+        minPolarAngle={0.8}
+        maxPolarAngle={1.25}
         enableDamping
       />
     </Canvas>
