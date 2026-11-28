@@ -42,6 +42,18 @@ body {
   border-radius: 1rem;
 }
 
+/* Brushed black titanium for the iPhone frame and buttons */
+.titanium {
+  background: linear-gradient(135deg, #7a7a80 0%, #34343a 14%, #1d1d21 40%, #2a2a2f 60%, #1d1d21 80%, #6e6e74 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+/* Buttons catch more light than the band, so they read against a dark page */
+.titanium-button {
+  background: linear-gradient(90deg, #4a4a50, #9a9aa0 50%, #4a4a50);
+  box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.15);
+}
+
 /* Italic serif accent word in headlines */
 .text-accent {
   font-family: var(--font-accent), Georgia, serif;
