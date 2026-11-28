@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { MotionConfig } from "@/components/MotionConfig";
 import "./globals.css";
 
@@ -10,6 +10,14 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+// Italic serif used for one accent word in each headline
+const instrumentSerif = Instrument_Serif({
+  variable: "--font-accent",
+  weight: "400",
+  style: "italic",
   subsets: ["latin"],
 });
 
@@ -67,7 +75,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <MotionConfig>{children}</MotionConfig>

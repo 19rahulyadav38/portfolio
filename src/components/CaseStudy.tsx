@@ -60,7 +60,7 @@ export function CaseStudy() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading
           eyebrow="// 03 · case study"
-          title={<>Horocosmo: hardening a <span className="text-gradient">live marketplace</span></>}
+          title={<>Horocosmo: hardening a <span className="text-accent">live marketplace</span></>}
           description="Astro Arun Pandit's consumer app: live chat and audio consultations with astrologers, a wallet and payments, and e-commerce. I audited the whole app, turned the findings into a ranked roadmap, and owned store releases through the 2.2.x line."
         />
 

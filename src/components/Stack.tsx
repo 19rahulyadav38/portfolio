@@ -43,7 +43,7 @@ export function Stack() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading
           eyebrow="// 05 · architecture"
-          title="The stack, layer by layer"
+          title={<>The stack, layer by <span className="text-accent">layer</span></>}
           description="Web and mobile, from native modules up to the dashboards that tell me when something breaks."
         />
 

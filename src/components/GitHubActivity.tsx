@@ -13,7 +13,7 @@ export async function GitHubActivity() {
         <div className="flex flex-wrap items-end justify-between gap-x-6">
           <SectionHeading
             eyebrow="// 07 · commit history"
-            title="A year of shipping, in 3D"
+            title={<>A year of shipping, in <span className="text-accent">3D</span></>}
             description="Every GitHub contribution I've made, one bar per day. Taller and brighter means a busier day."
           />
           <a

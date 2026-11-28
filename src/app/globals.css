@@ -42,8 +42,14 @@ body {
   border-radius: 1rem;
 }
 
-/* Violet-to-green headline accent */
-.text-gradient {
+/* Italic serif accent word in headlines */
+.text-accent {
+  font-family: var(--font-accent), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  /* Room for the italic overhang so the gradient clip doesn't cut it */
+  padding-right: 0.08em;
   background: linear-gradient(90deg, #c4b5fd, #8b5cf6 45%, var(--signal));
   -webkit-background-clip: text;
   background-clip: text;

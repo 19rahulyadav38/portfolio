@@ -123,7 +123,7 @@ export function ClientWork() {
           <div className="[&>div]:mb-0">
             <SectionHeading
               eyebrow="// 04 · shipped work"
-              title="Apps and sites I've shipped"
+              title={<>Apps and sites I&apos;ve <span className="text-accent">shipped</span></>}
               description="Mobile apps used by millions at Zupee, and web apps, dashboards and PWAs for clients."
             />
           </div>

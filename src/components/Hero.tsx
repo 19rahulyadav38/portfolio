@@ -78,7 +78,7 @@ export function Hero() {
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-[4.25rem] font-bold tracking-tight leading-[1.05] mb-6">
-            Real-time web and mobile apps that <span className="text-gradient">millions rely on.</span>
+            Real-time web and mobile apps that <span className="text-accent">millions rely on.</span>
           </h1>
 
           <p className="font-mono text-base md:text-lg text-brand-muted h-7 mb-6">

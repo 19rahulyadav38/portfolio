@@ -58,7 +58,7 @@ export function ExperienceTimeline() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading
           eyebrow="// 02 · release log"
-          title="Experience"
+          title={<>Experience, <span className="text-accent">release by release</span></>}
           description="Every role so far, newest first."
         />
 

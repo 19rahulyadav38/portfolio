@@ -109,7 +109,7 @@ export function Impact() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading
           eyebrow="// 01 · production telemetry"
-          title="Impact you can measure"
+          title={<>Impact you can <span className="text-accent">measure</span></>}
           description="Numbers from apps I've built and run in production, with where they came from."
         />
 

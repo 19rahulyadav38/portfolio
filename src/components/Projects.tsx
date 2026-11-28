@@ -74,7 +74,7 @@ export function Projects() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading
           eyebrow="// 06 · side projects"
-          title="Built after hours"
+          title={<>Built after <span className="text-accent">hours</span></>}
           description="Things I designed and built on my own time."
         />
 

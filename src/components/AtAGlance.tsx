@@ -12,7 +12,7 @@ export function AtAGlance() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading
           eyebrow="// 00 · at a glance"
-          title="How I work, in one screen"
+          title={<>How I work, in one <span className="text-accent">screen</span></>}
           description="The loop I run on every release, what I build with, and where I am right now."
         />
 
