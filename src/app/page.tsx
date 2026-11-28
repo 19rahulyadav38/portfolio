@@ -8,6 +8,7 @@ import { Projects } from "@/components/Projects";
 import { Contact } from "@/components/Contact";
 import { CaseStudy } from "@/components/CaseStudy";
 import { ClientWork } from "@/components/ClientWork";
+import { GitHubActivity } from "@/components/GitHubActivity";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
         <ClientWork />
         <Stack />
         <Projects />
+        <GitHubActivity />
         <Contact />
       </main>
 
@@ -33,7 +35,7 @@ export default function Home() {
             all systems operational
           </span>
           <span>© {new Date().getFullYear()} Rahul Yadav</span>
-          <span>built with Next.js · Tailwind CSS</span>
+          <span>built with Next.js · Tailwind CSS · three.js</span>
         </div>
       </footer>
     </>
