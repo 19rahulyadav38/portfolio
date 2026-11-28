@@ -9,6 +9,8 @@ import { Contact } from "@/components/Contact";
 import { CaseStudy } from "@/components/CaseStudy";
 import { ClientWork } from "@/components/ClientWork";
 import { GitHubActivity } from "@/components/GitHubActivity";
+import { AtAGlance } from "@/components/AtAGlance";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -17,6 +19,7 @@ export default function Home() {
       <main className="min-h-screen bg-background text-foreground antialiased selection:bg-brand selection:text-white">
         <Hero />
         <ShipLog />
+        <AtAGlance />
         <Impact />
         <ExperienceTimeline />
         <CaseStudy />
@@ -27,17 +30,7 @@ export default function Home() {
         <Contact />
       </main>
 
-      {/* Status bar */}
-      <footer className="border-t border-white/10 bg-black/40 font-mono text-xs text-brand-muted">
-        <div className="max-w-6xl mx-auto px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span className="flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-signal" />
-            all systems operational
-          </span>
-          <span>© {new Date().getFullYear()} Rahul Yadav</span>
-          <span>built with Next.js · Tailwind CSS · three.js</span>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }
